@@ -776,4 +776,3 @@ document.addEventListener('input', bindEv); document.addEventListener('change', 
   if (tok) { S.token = tok; if (c && c.token === tok && c.d) { S.d = c.d; try { enterApp(); } catch (e) { console.error(e); } refresh(true); } else refresh(false); }
   else showOnly('vLogin');
 })();
-
